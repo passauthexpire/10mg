@@ -1,0 +1,149 @@
+{
+  "HomePage": {
+    "title": "10mg | AI health solution wey sabi"
+  },
+  "navbar": {
+    "login": "Log in",
+    "signup": "Sign up"
+  },
+  "navLinks": {
+    "services": "Services",
+    "about": "About Us",
+    "careers": "Careers",
+    "blog": "Blog",
+    "faq": "FAQs"
+  },
+  "signup": "Sign up",
+
+  "hero": {
+    "headline": "Make # and # boro boro decisions with our credit scoring solution for healthcare loans.",
+    "safer": "safer",
+    "faster": "sharp sharp",
+    "description": "Our credit scoring solution go help lenders like you make better lending decisions, so healthcare providers fit get affordable loans and drugs without collateral.",
+    "video": "Watch video",
+    "cta2": "Learn more"
+  },
+  "brandSliderHeading": {
+    "title": "PARTNERS DEM WEY TRUST US FOR WORLDWIDE"
+  },
+  "risk": {
+    "title1": "Plenty healthcare people for Africa dey struggle to get loan because lenders dey see dem as too risky.",
+    "heading1": "Risk wahala",
+    "description1": "If dem no get money, these healthcare people no fit get the medicine dem need to grow their service or take care of basic health needs.",
+
+    "title2": "You be lender, you wan help but you gatz know say your investment safe.",
+    "heading2": "Investment Safety",
+    "description2": "Our credit scoring solution dey help lenders make better decisions, so healthcare people fit access single-digit loans and medicine without needing collateral."
+  },
+  "benefits": {
+    "title": "Credit Scoring System wey go make lending safe",
+    "heading": "No collateral, easy access to single-digit loans",
+    "description": "10mg health credit scoring system na AI solution wey dey give you clear picture of how healthcare provider fit pay back loan. E dey help reduce your risk, so you fit lend with confidence.",
+    "altText": "Benefit Image"
+  },
+  "founder": {
+    "heading": "From Oga Desk",
+    "message": "For 10mg health, we dey work together to change how dem dey pay for health care for developing countries using new technology. Our goal na to help healthcare providers get money wey dem need by helping lenders offer safe financing through our systems.",
+    "author": "Christain Nwachukwu",
+    "authorTitle": "OGA PATAPATA"
+  },
+  "matters": {
+    "heading": "Why e Matter",
+    "message": "Wit our credit score solution, no be only your investment you dey protect; you dey also help healthcare people get resources wey dem need for their community. Na win-win for everybody."
+  },
+  "secondMatters": {
+    "heading": "Less wahala for healthcare people, lower costs for patients.",
+    "message": "Our partnership and financing with medicine makers dey close supply chain gap, dey give healthcare people 23% discount and reduce patient cost by 15%."
+  },
+  "animationCounter": {
+    "heading": "Wit our AI code trees, plenty healthcare people fit access loans without collateral.",
+    "lenders": "Lenders",
+    "healthtechVendor": "Healthtech vendor",
+    "experience": "Years of Experience",
+    "patients": "Patients/month",
+    "pharmacies": "Pharmacies",
+    "hospitals": "Hospitals"
+  },
+  "happyCustomer": {
+    "heading": "Happy Customers",
+    "message": "Make you hear from lenders wey don use our solution. Dem go tell you how e help dem make better decisions and support healthcare people wey need am.",
+    "author1": "Dr. Nurudeen, MD, St. Patricks Hospital, Abuja",
+    "content1": "10mg Health help us pay back bank debt with lower interest and no collateral. This one allow us hire more healthcare professionals wey don improve our service and care for patients. The loan process dey smooth and repayment get flexibility, e change our clinic well well.",
+    "author2": "Spr. Pharmacist, Benjitto Maternity Clinic, Yola.",
+    "content2": "To get funding through 10mg easy and sharp. E help us expand healthcare reach to three more communities, and e improve health well well for the people.",
+    "author3": "Pharmacist Director, Napoco Pharmacy, Kaduna",
+    "content3": "10mg Health platform change the way our pharmacy dey operate with loans wey no need collateral. We fit restock important medicine fast fast. Our patients dey get their treatment on time now, and the repayment terms dey very flexible."
+  },
+  "icons": {
+    "heading": "Wit strong partners and investors, we dey here to make healthcare easy for people to access."
+  },
+  "cta": {
+    "heading": "Help healthcare people get the money wey dem need—without the risk",
+    "getStarted": "Start now",
+    "learn": "Learn more"
+  },
+  "contact": {
+    "heading": "Make we yarn",
+    "message": "We sabi say you fit get worry about lending without collateral. Our system dey designed to reduce risk and give you the confidence wey you need.",
+    "labels": {
+      "name": "Name",
+      "email": "Email",
+      "pharmacy": "Pharmacy Name",
+      "message": "Message"
+    },
+    "placeholders": {
+      "name": "Full Name",
+      "email": "Type your email",
+      "pharmacy": "Pharmacy Name",
+      "message": "Type your message..."
+    },
+    "errors": {
+      "name": "Full name na important",
+      "email": "Email na important",
+      "emailPattern": "Email address no correct",
+      "pharmacy": "Pharmacy name na important",
+      "message": "Message na important"
+    },
+    "submit": "Send Message",
+    "loading": "Dey submit...",
+    "toast": {
+      "success": "Your message don send successfully.",
+      "error": "Error dey send your message. Try again later."
+    }
+  },
+  "footer": {
+    "links": {
+      "about": "About Us",
+      "careers": "Work with Us",
+      "blog": "Resources",
+      "terms": "Terms of Service",
+      "privacy": "Privacy Policy"
+    },
+    "form": {
+      "heading": "Our Newsletter",
+      "label": "Email",
+      "placeholder": "Enter your email",
+      "error": "Enter your email address",
+      "subscribe": "Subscribe"
+    },
+    "location": {
+    "placeholder": "Move cursor for country address...",
+      "country1": "Nigeria",
+      "city1": "Lagos",
+      "address1": "34, Adebayo Mokuolu street, Anthony Village, Lagos State."
+    ,
+      "country2": "UK",
+      "city2": "United Kingdom",
+      "address2": "B2 Tomlinson House. 325 Tyburn Road B24 8HJ."
+    ,
+      "country3": "Senegal",
+      "city3": "Dakar",
+      "address3": "Immeuble Jaaraf, Boulevard Saint Louis x Rue des Ecrivains, POINT E."
+    ,
+      "country4": "US",
+      "city4": "Wilmington, Delaware",
+      "address4": "1007 N Orange Street 4th floor Ste 1382, Wilmington 19801 Delaware."
+  },
+    "copyright": "© 2024 10mg. All Rights Reserved."
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "navbar": {
+    "login": "Se connecter",
+    "register": "Commencer"
+  },
+  "navLinks": {
+    "services": "Services",
+    "about": "À propos de nous",
+    "careers": "Carrières",
+    "blog": "Blog",
+    "faq": "FAQs"
+  },
+  "signup": "S'inscrire",
+  "HomePage": {
+    "title": "10mg | Solution de santé propulsée par l'IA"
+  },
+
+  "hero": {
+    "headline": "Prenez des décisions de prêt # et # avec notre solution de score de crédit pour les prêts de santé.",
+    "safer": "plus sûres",
+    "faster": "plus rapides",
+    "description": "Notre solution de score de crédit aide les prêteurs comme vous à prendre des décisions de prêt sécurisées, afin que les prestataires de soins de santé puissent obtenir des prêts et des médicaments abordables sans garantie.",
+    "video": "Regarder la vidéo",
+    "cta2": "En savoir plus"
+  },
+  "brandSliderHeading": {
+    "title": "FIABLE PAR DES PARTENAIRES DANS LE MONDE ENTIER"
+  },
+  "risk": {
+    "title1": "De nombreux prestataires de soins de santé en Afrique ont du mal à obtenir des prêts parce que les prêteurs les considèrent comme trop risqués.",
+    "heading1": "Préoccupations liées aux risques",
+    "description1": "Sans accès au financement, ces prestataires ne peuvent pas obtenir les médicaments dont ils ont besoin pour développer leurs services ou répondre aux besoins de soins de santé de base.",
+
+    "title2": "Vous êtes un prêteur, vous voulez aider, mais vous devez savoir que votre investissement est sûr.",
+    "heading2": "Sécurité de l'investissement",
+    "description2": "Notre solution de score de crédit aide les prêteurs à prendre des décisions sûres, afin que les prestataires de soins de santé puissent accéder à des prêts à un seul chiffre et à des médicaments sans avoir besoin de garantie."
+  },
+
+  "benefits": {
+    "title": "Un système de score de crédit qui rend les prêts sûrs",
+    "heading": "Un accès sans garantie à des prêts à un chiffre",
+    "description": "Le système de score de crédit de 10mg health est une solution IA conçue pour vous fournir une image claire de la capacité d'un prestataire de soins de santé à rembourser un prêt. Il est conçu pour réduire votre risque, afin que vous puissiez prêter en toute confiance.",
+    "altText": "Image du bénéfice"
+  },
+  "founder": {
+    "heading": "Le Bureau du Fondateur",
+    "message": "Chez 10mg health, nous travaillons ensemble pour changer la manière dont les soins de santé sont financés dans les pays en développement en utilisant de nouvelles technologies. Notre objectif est d'aider les prestataires de soins de santé à obtenir les fonds dont ils ont besoin en aidant les prêteurs à offrir un financement sûr grâce à nos systèmes.",
+    "author": "Christain Nwachukwu",
+    "authorTitle": "DIRECTEUR GÉNÉRAL"
+  },
+  "matters": {
+    "heading": "Pourquoi c'est important",
+    "message": "En utilisant notre solution de score de crédit, vous ne protégez pas seulement votre investissement; vous aidez également les prestataires de soins de santé à accéder à des ressources essentielles pour leurs communautés. C'est gagnant-gagnant."
+  },
+  "secondMatters": {
+    "heading": "Moins de charge pour les prestataires de soins de santé, des coûts plus bas pour les patients.",
+    "message": "Nos partenariats et financements avec les fabricants de médicaments comblent le déficit de la chaîne d'approvisionnement, offrant aux prestataires de soins de santé une réduction de 23% et aux patients une réduction de 15% des coûts."
+  },
+  "animationCounter": {
+    "heading": "Avec nos arbres de code AI, des milliers de prestataires de soins de santé peuvent accéder à des prêts à un chiffre sans garanties.",
+    "lenders": "Prêteurs",
+    "healthtechVendor": "Fournisseur de technologies de santé",
+    "experience": "Années d'expérience",
+    "patients": "Patients/mois",
+    "pharmacies": "Pharmacies",
+    "hospitals": "Hôpitaux"
+  },
+  "happyCustomer": {
+    "heading": "Clients Satisfaits",
+    "message": "Écoutez les prêteurs qui ont utilisé notre solution. Ils partagent comment cela les a aidés à prendre des décisions intelligentes et à soutenir les prestataires de soins de santé dans le besoin.",
+    "author1": "Dr. Nurudeen, MD, Hôpital St. Patricks, Abuja",
+    "content1": "10mg Health nous a permis de rembourser les dettes bancaires avec des taux d'intérêt plus bas et sans garantie, nous permettant d'embaucher davantage de professionnels de la santé. Cela a amélioré notre prestation de services et les soins aux patients. Le processus de prêt fluide et la flexibilité du remboursement ont été transformateurs pour notre clinique.",
+    "author2": "Pharmacien Principal, Clinique Benjitto Maternité, Yola",
+    "content2": "L'accès au financement via 10mg était simple et efficace, nous permettant d'étendre les services de santé à trois autres communautés, améliorant considérablement la santé et maintenant des opérations fluides.",
+    "author3": "Directeur Pharmacien, Pharmacie Napoco, Kaduna",
+    "content3": "La plateforme 10mg Health a révolutionné les opérations de notre pharmacie avec des prêts sans garantie, nous avons pu réapprovisionner rapidement les médicaments essentiels. Nos patients reçoivent désormais leurs traitements à temps, et les conditions de remboursement flexibles ont été incroyablement accommodantes."
+  },
+  "icons": {
+    "heading": "Avec des partenaires et des investisseurs solides, nous sommes ici pour faciliter l'accès aux soins de santé."
+  },
+  "cta": {
+    "heading": "Aidez les prestataires de soins de santé à obtenir le financement dont ils ont besoin—sans le risque",
+    "getStarted": "Commencer",
+    "learn": "En savoir plus"
+  },
+  "contact": {
+    "heading": "Contactez-nous",
+    "message": "Nous comprenons que vous pourriez avoir des préoccupations concernant les prêts sans garantie. Notre système est conçu pour minimiser les risques et vous fournir l'assurance dont vous avez besoin.",
+    "labels": {
+      "name": "Nom Complet",
+      "email": "Email",
+      "pharmacy": "Nom de la Pharmacie",
+      "message": "Message"
+    },
+    "placeholders": {
+      "name": "Nom Complet",
+      "email": "Saisissez votre email",
+      "pharmacy": "Nom de la Pharmacie",
+      "message": "Saisissez votre message..."
+    },
+    "errors": {
+      "name": "Le nom complet est requis",
+      "email": "L'email est requis",
+      "emailPattern": "Adresse email invalide",
+      "pharmacy": "Le nom de la pharmacie est requis",
+      "message": "Le message est requis"
+    },
+    "submit": "Envoyer le Message",
+    "loading": "Envoi en cours...",
+    "toast": {
+      "success": "Votre message a été envoyé avec succès.",
+      "error": "Une erreur s'est produite lors de l'envoi de votre message. Veuillez réessayer plus tard."
+    }
+  },
+  "footer": {
+    "links": {
+      "about": "À propos de nous",
+      "careers": "Travailler avec nous",
+      "blog": "Ressources",
+      "terms": "Conditions de service",
+      "privacy": "Politique de confidentialité"
+    },
+    "form": {
+      "heading": "Notre Newsletter",
+      "label": "Email",
+      "placeholder": "Entrez votre email",
+      "error": "Veuillez entrer votre adresse email",
+      "subscribe": "S'abonner"
+    },
+    "location": {
+      "placeholder": "Survolez le pays pour voir l'adresse...",
+        "country1": "Nigéria",
+        "city1": "Lagos",
+        "address1": "34, rue Adebayo Mokuolu, Anthony Village, État de Lagos.",
+        "country2": "Royaume-Uni",
+        "city2": "Royaume-Uni",
+        "address2": "B2 Tomlinson House. 325 Tyburn Road B24 8HJ."
+      ,
+        "country3": "Sénégal",
+        "city3": "Dakar",
+        "address3": "Immeuble Jaaraf, Boulevard Saint Louis x Rue des Écrivains, POINT E."
+      ,
+        "country4": "États-Unis",
+        "city4": "Wilmington, Delaware",
+        "address4": "1007 N Orange Street, 4ème étage Ste 1382, Wilmington 19801 Delaware."
+    
+    },
+    "copyright": "© 2024 10mg. Tous droits réservés."
+  }
+}

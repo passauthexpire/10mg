@@ -1,0 +1,61 @@
+{
+  "faq": {
+    "hero": {
+      "title": "Empoderando la financiación de la atención médica con precisión de IA: Tus preguntas respondidas",
+      "search": "buscar un tema o pregunta"
+    },
+    "content": {
+      "topic": "Explora temas comunes",
+      "questions": {
+        "ques1": "¿Qué es la Solución de Calificación Crediticia con IA de 10mg Health?",
+        "ques2": "¿Cómo funciona su sistema de calificación crediticia?",
+        "ques3": "¿Por qué deberían los prestamistas confiar en su IA para las decisiones de crédito?",
+        "ques4": "¿Qué tan rápido puedo tomar decisiones de crédito con su sistema?",
+        "ques5": "¿Es esta solución adecuada para todos los tipos de proveedores de atención médica?",
+        "ques6": "¿Puede explicar el impacto en los costos de atención al paciente?",
+        "ques7": "Seguridad y privacidad: ¿cómo manejan los datos sensibles?",
+        "ques8": "¿Qué tipo de soporte puedo esperar después de implementar su solución?",
+        "ques9": "¿Cómo nos beneficia su asociación con los fabricantes de medicamentos?",
+        "ques10": "¿Puede proporcionar ejemplos de resultados exitosos de préstamos?",
+        "ques11": "¿Qué pasa si necesito escalar mis operaciones de préstamo?",
+        "ques12": "¿Cómo empiezo a usar su solución de calificación crediticia?",
+        "ques13": "¿Qué distingue su solución de otras plataformas de calificación crediticia?",
+        "ques14": "¿Hay costos ocultos o cargos?",
+        "ques15": "¿Cómo puedo obtener más información o contactar al soporte?",
+        "ques16": "¿Opera 10mg Health como una solución de comercio electrónico?",
+        "ques17": "¿Qué tan seguro es la plataforma de comercio electrónico para las transacciones?",
+        "ques18": "¿Cómo puedo solicitar crédito en la plataforma?",
+        "ques19": "¿Cómo hago los pagos para las compras realizadas a crédito?",
+        "ques20": "¿Puedo devolver productos comprados a través de la plataforma?",
+        "ques21": "¿Hay recursos educativos para ayudarme a entender cómo gestionar el crédito de manera responsable?"
+      },
+      "answers": {
+        "ans1": "Nuestra herramienta utiliza IA avanzada para verificar si los proveedores de atención médica pueden devolver un préstamo. Esto ayuda a los prestamistas a tomar decisiones más seguras sin necesidad de una garantía. Se trata de hacer que los préstamos sean menos riesgosos para los prestamistas y dar a más proveedores acceso a préstamos.",
+        "ans2": "Nuestro sistema analiza una variedad de puntos de datos clave para evaluar la capacidad de pago de los proveedores de atención médica. Al aprovechar la IA, proporcionamos un perfil de riesgo detallado que ayuda a un prestamista a decidir con mayor precisión y confianza.",
+        "ans3": "Hemos aprovechado el poder de los algoritmos de aprendizaje automático y los análisis de datos en tiempo real para que nuestra calificación sea no solo precisa, sino también capaz de adaptarse rápidamente a nueva información. Esta estrategia dinámica reduce el riesgo y aumenta la confianza en el proceso de préstamo.",
+        "ans4": "Nuestro sistema de verificación digital se integra sin problemas para un análisis rápido, lo que permite a los prestamistas tomar decisiones en minutos, en comparación con los métodos tradicionales que tardan meses. Esto significa un acceso más rápido a fondos para los proveedores de atención médica.",
+        "ans5": "¡Absolutamente! Ya sea que estés tratando con farmacias, hospitales o clínicas, nuestra solución se adapta a varios entornos de atención médica en mercados emergentes, asegurando la inclusión.",
+        "ans6": "Al facilitar el financiamiento, los proveedores pueden comprar medicamentos a precios más bajos, lo que reduce directamente los costos para los pacientes en un 15%. Se trata de hacer la atención médica más asequible.",
+        "ans7": "Priorizamos la seguridad de los datos con cifrado avanzado y el cumplimiento de las normativas internacionales de protección de datos. Tus datos, y los de los proveedores, permanecen confidenciales.",
+        "ans8": "Ofrecemos soporte integral, que incluye asistencia con la integración, capacitación y servicio al cliente continuo para garantizar que aproveches al máximo nuestra plataforma. Estamos aquí para ayudarte a tener éxito.",
+        "ans9": "Nuestras asociaciones aseguran una cadena de suministro estable, lo que permite compras al por mayor a costos más bajos. Este beneficio se traslada a ti, ofreciendo opciones de financiamiento competitivas, seguras y beneficiosas.",
+        "ans10": "Aquí en 10mg Health, hemos visto historias de éxito significativas. Por ejemplo, un prestamista reportó un aumento del 20% en aprobaciones de préstamos sin impagos usando nuestro sistema. Historias reales de clientes reales resaltan nuestra efectividad.",
+        "ans11": "Nuestra plataforma está diseñada para escalar contigo. Ya sea que estés expandiéndote a nuevos mercados o aumentando tu cartera de préstamos, nuestra IA se adapta a tus necesidades crecientes. Incluimos una opción de conversión de divisas para permitir préstamos transfronterizos sin costo adicional.",
+        "ans12": "¡Empezar es fácil! Haz clic en el botón 'Comenzar', completa el formulario con tus datos y uno de nuestros expertos te contactará para guiarte en el proceso de configuración.",
+        "ans13": "Nuestra solución se destaca al enfocarse en el sector de la salud y proporcionar beneficios directos, como la reducción de costos de medicamentos para los usuarios. Además, nuestra plataforma impulsada por IA agiliza todo el proceso de préstamo, desde la verificación del cliente hasta la dispersión y cobranza del préstamo.",
+        "ans14": "Creemos en la transparencia. Todos los precios son claros, sin tarifas ocultas. Nuestro modelo incluye un servicio integral por una tarifa plana.",
+        "ans15": "Para consultas o soporte detallado, no dudes en contactarnos a través del formulario, enviar un correo a info@10mg.co.uk o llamarnos.",
+        "ans16": "Sí, la Plataforma de 10mg Health opera una solución de comercio electrónico. Nuestra plataforma permite a los usuarios navegar y comprar productos de salud con facilidad.",
+        "ans17": "Nuestra plataforma emplea cifrado SSL y cumple con los estándares para transacciones en línea seguras.",
+        "ans18": "Solicitar crédito en la Plataforma 10mg Health es fácil durante el proceso de pago. Nuestra IA te guía en el proceso.",
+        "ans19": "Hacer pagos en la plataforma 10mg Health es sencillo y sin complicaciones. A través del panel de control de tu cuenta, puedes gestionar fácilmente los pagos utilizando varios métodos como tarjetas de débito, débitos directos y transferencias bancarias. Para ayudarte a mantenerte al día, recibirás recordatorios oportunos antes de la fecha de vencimiento de cada pago, lo que garantiza una gestión financiera efectiva y evita cargos por retraso. Nuestro panel de control fácil de usar te permite ver tu cronograma de pagos, rastrear tu historial de pagos y hacer los ajustes necesarios, proporcionando una experiencia de reembolso fluida que te permite concentrarte en tu salud y bienestar sin estrés financiero. Un cronograma de pagos puntual y actualizado tiene un impacto positivo en tu puntaje de crédito y permite que tu límite de préstamo aumente de manera constante.",
+        "ans20": "Sí, tenemos una política de devoluciones. Consulta nuestra página para más detalles.",
+        "ans21": "Sí, ofrecemos recursos para ayudarte a gestionar tu crédito, incluyendo consejos sobre presupuestos y pagos a tiempo."
+      },
+      "contact": "¿No encuentras lo que buscas?",
+      "description": "Si tienes más preguntas o necesitas más ayuda, llámanos, envíanos un correo electrónico o simplemente completa el formulario a continuación, y nuestro equipo dedicado se pondrá en contacto contigo rápidamente. Tus consultas importan, y estamos ansiosos por brindarte la información que necesitas.",
+      "whatsappM": "Envíanos un mensaje",
+      "emailM": "Envíanos un correo"
+    }
+  }
+}

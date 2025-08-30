@@ -1,0 +1,146 @@
+{
+  "HomePage": {
+    "title": "10mg | AI powered health solution"
+  },
+  "navbar": {
+    "login": "Log in",
+    "signup": "Sign up"
+  },
+  "navLinks": {
+    "services": "Services",
+    "about": "About Us",
+    "careers": "Careers",
+    "blog": "Blog",
+    "faq": "FAQs"
+  },
+  "signup": "Sign up",
+  "hero": {
+    "headline": "Make # and # lending decisions with our credit scoring solution for healthcare loans.",
+    "safer": "safer",
+    "faster": "faster",
+    "description": "Our credit scoring solution helps lenders like you make safe lending decisions, so healthcare providers can get affordable loans and medications without collateral.",
+    "video": "Watched video",
+    "cta2": "Learn more"
+  },
+  "brandSliderHeading": {
+    "title": "TRUSTED BY THE PARTNERS WORLDWIDE"
+  },
+  "risk": {
+    "title1": "Many healthcare providers in Africa struggle to get loans because lenders see them as too risky.",
+    "heading1": "Risk concerns",
+    "description1": "Without access to financing, these providers can’t get the medications they need to grow their services or meet the need of basic healthcare.",
+
+    "title2": "You're a lender, you want to help but you need to know your investment is safe.",
+    "heading2": "Investment Safety",
+    "description2": "Our credit scoring solution helps lenders make safe decisions, so healthcare providers can access single-digit loans and medications without needing collateral."
+  },
+  "benefits": {
+    "title": "A Credit Scoring System That Makes Lending Safe",
+    "heading": "A collateral-free, seamless access to single-digit loans",
+    "description": "10mg health’s credit scoring system is an AI solution designed to provide you a clear picture of a healthcare provider’s ability to repay a loan. It’s built to reduce your risk, so you can lend with confidence.",
+    "altText": "Benefit Image"
+  },
+  "founder": {
+    "heading": "Founder's Desk",
+    "message": "At 10mg health, we are working together to change how health care is paid for in developing countries using new technology. Our goal is to help healthcare providers get the money they need by helping lenders offer safe financing through our systems.",
+    "author": "Christain Nwachukwu",
+    "authorTitle": "CHIEF EXECUTIVE OFFICER"
+  },
+  "matters": {
+    "heading": "Why it Matters",
+    "message": "Using our credit score solution, you're not just protecting your investment; you're also helping healthcare providers access essential resources for their communities. It's a win-win."
+  },
+  "secondMatters": {
+    "heading": "Less burden for healthcare providers, lower out-of-pocket costs for patients.",
+    "message": "Our partnerships and financing with medication manufacturers close the supply chain gap, giving healthcare providers a 23% discount and patients a 15% cost reduction."
+  },
+  "animationCounter": {
+    "heading": "With our AI code trees, thousands of healthcare providers can access single-digit loans without collaterals.",
+    "lenders": "Lenders",
+    "healthtechVendor": "Healthtech vendor",
+    "experience": "Years of Experience",
+    "patients": "Patients/month",
+    "pharmacies": "Pharmacies",
+    "hospitals": "Hospitals"
+  },
+  "happyCustomer": {
+    "heading": "Happy Customers",
+    "message": "Hear from lenders who’ve used our solution. They share how it helped them make smart decisions and supported healthcare providers in need.",
+    "author1": "Dr. Nurudeen, MD, St. Patricks Hospital, Abuja",
+    "content1": "10mg Health enabled us to repay bank debts with lower interest and no collateral, allowing us to hire more healthcare professionals. This enhanced our service delivery and patient care. The seamless loan process and repayment flexibility have been transformative for our clinic.",
+    "author2": "Spr. Pharmacist, Benjitto Maternity Clinic, Yola.",
+    "content2": "Accessing funding through 10mg was simple and efficient, allowing us to expand healthcare services to three more communities, significantly improving health and maintaining smooth operations.",
+    "author3": "Pharmacist Director, Napoco Pharmacy, Kaduna",
+    "content3": "10mg Health's platform revolutionized our pharmacy's operations with collateral-free loans, we could restock essential medications swiftly. Our patients now receive their treatments on time, and the flexible repayment terms have been incredibly accomodating."
+  },
+  "icons": {
+    "heading": "With strong partners and investors, we are here to make healthcare easier to access."
+  },
+  "cta": {
+    "heading": "Help Healthcare Providers Get Financing They Need—Without the Risk",
+    "getStarted": "Get started",
+    "learn": "Learn more"
+  },
+  "contact": {
+    "heading": "Get in touch",
+    "message": "We understand you might have concerns about lending without collateral. Our system is designed to minimize risk and provide you with the assurance you need.",
+    "labels": {
+      "name": " Full Name",
+      "email": "Email",
+      "pharmacy": "Pharmacy Name",
+      "message": "Message"
+    },
+    "placeholders": {
+      "name": " Full Name",
+      "email": "Type your email",
+      "pharmacy": "Pharmacy Name",
+      "message": "Type your message..."
+    },
+    "errors": {
+      "name": "Full name is required",
+      "email": "Email is required",
+      "emailPattern": "Invalid email address",
+      "pharmacy": "Pharmacy name is required",
+      "message": "Message is required"
+    },
+    "submit": "Send Message",
+    "loading": "Submitting...",
+    "toast": {
+      "success": "Your message has been sent successfully.",
+      "error": "There was an error sending your message. Please try again later."
+    }
+  },
+  "footer": {
+    "links": {
+      "about": "About Us",
+      "careers": "Work with Us",
+      "blog": "Resources",
+      "terms": "Terms of Service",
+      "privacy": "Privacy policy"
+    },
+    "form": {
+      "heading": "Our Newsletter",
+      "label": "Email",
+      "placeholder": "Enter your email",
+      "error": "Enter your email address",
+      "subscribe": "Subscribe"
+    },
+    "location": {
+      "placeholder": "Hover on country to see address...",
+      "country1": "Nigeria",
+      "city1": "Lagos",
+      "address1": "34, Adebayo Mokuolu street, Anthony Village Lagos State.",
+      "country2": "UK",
+      "city2": "United kingdom",
+      "address2": "B2 Tomlinson House. 325 Tyburn Road B24 8HJ.",
+      "country3": "Senegal",
+      "city3": "Dakar",
+      "address3": "Immeuble Jaaraf, Boulevard Saint Louis x Rue des Ecrivains, POINT E.",
+      "country4": "US",
+      "city4": "United States",
+      "address4": "1007 N Orange Street 4th floor Ste 1382, wilmington 19801 Delaware."
+    },
+    "copyright": "© 2024 10mg. All Rights Reserved."
+
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "faq": {
+    "hero": {
+      "title": "Optimiser le financement des soins de santé avec la précision de l'IA : Vos questions répondues",
+      "search": "rechercher un sujet ou une question"
+    },
+    "content": {
+      "topic": "Parcourir les sujets courants",
+      "questions": {
+        "ques1": "Qu'est-ce que la solution de score de crédit avec IA de 10mg Health ?",
+        "ques2": "Comment fonctionne votre système de score de crédit ?",
+        "ques3": "Pourquoi les prêteurs devraient-ils faire confiance à votre IA pour les décisions de crédit ?",
+        "ques4": "À quelle vitesse puis-je prendre des décisions de crédit avec votre système ?",
+        "ques5": "Cette solution est-elle adaptée à tous les types de prestataires de soins de santé ?",
+        "ques6": "Pouvez-vous expliquer l'impact sur les coûts des soins aux patients ?",
+        "ques7": "Sécurité et confidentialité : comment gérez-vous les données sensibles ?",
+        "ques8": "Quel type de support puis-je attendre après la mise en œuvre de votre solution ?",
+        "ques9": "Comment votre partenariat avec les fabricants de médicaments nous profite-t-il ?",
+        "ques10": "Pouvez-vous fournir des exemples de résultats réussis de prêts ?",
+        "ques11": "Que faire si je dois augmenter mes opérations de prêt ?",
+        "ques12": "Comment puis-je commencer à utiliser votre solution de score de crédit ?",
+        "ques13": "Qu'est-ce qui distingue votre solution des autres plateformes de score de crédit ?",
+        "ques14": "Y a-t-il des coûts ou des frais cachés ?",
+        "ques15": "Comment puis-je en savoir plus ou contacter le support ?",
+        "ques16": "10mg Health fonctionne-t-il comme une solution de commerce électronique ?",
+        "ques17": "Quelle est la sécurité de la plateforme de commerce électronique pour les transactions ?",
+        "ques18": "Comment puis-je demander un crédit sur la plateforme ?",
+        "ques19": "Comment puis-je effectuer des paiements pour des achats effectués à crédit ?",
+        "ques20": "Puis-je retourner des produits achetés via la plateforme ?",
+        "ques21": "Existe-t-il des ressources éducatives pour m'aider à gérer le crédit de manière responsable ?"
+      },
+      "answers": {
+        "ans1": "Notre outil utilise une IA avancée pour vérifier si les prestataires de soins de santé peuvent rembourser un prêt. Cela aide les prêteurs à prendre des décisions plus sûres sans garantie. L'objectif est de réduire les risques pour les prêteurs et de donner accès à plus de prêts aux prestataires.",
+        "ans2": "Notre système analyse une gamme de points de données clés pour évaluer la capacité de remboursement des prestataires de soins de santé. En exploitant l'IA, nous fournissons un profil de risque détaillé, permettant aux prêteurs de décider avec plus de précision et de confiance.",
+        "ans3": "Nous avons tiré parti de la puissance des algorithmes d'apprentissage automatique et des analyses de données en temps réel pour rendre notre évaluation non seulement précise, mais aussi capable de s'adapter rapidement à de nouvelles informations. Cette stratégie dynamique réduit les risques et augmente la confiance dans le processus de prêt.",
+        "ans4": "Notre système de vérification numérique s'intègre sans effort pour une analyse rapide, permettant aux prêteurs de prendre des décisions en quelques minutes, comparé aux méthodes traditionnelles qui prennent des mois. Cela signifie un accès plus rapide aux fonds pour les prestataires de soins de santé.",
+        "ans5": "Absolument ! Que vous travailliez avec des pharmacies, des hôpitaux ou des cliniques, notre solution s'adapte à divers environnements de soins de santé sur les marchés émergents, garantissant l'inclusion.",
+        "ans6": "En facilitant le financement, les prestataires peuvent acheter des médicaments à des prix plus bas, réduisant directement les coûts pour les patients de 15 %. Il s'agit de rendre les soins de santé plus abordables.",
+        "ans7": "Nous donnons la priorité à la sécurité des données avec un cryptage avancé et respectons les réglementations internationales sur la protection des données. Vos données, ainsi que celles des prestataires, restent confidentielles.",
+        "ans8": "Nous offrons un support complet, y compris une assistance à l'intégration, une formation et un service client continu pour vous assurer de tirer le meilleur parti de notre plateforme. Nous sommes là pour vous aider à réussir.",
+        "ans9": "Nos partenariats garantissent une chaîne d'approvisionnement stable, permettant des achats en gros à des coûts réduits. Ce bénéfice vous est transmis, offrant des options de financement compétitives, sécurisées et avantageuses.",
+        "ans10": "Chez 10mg Health, nous avons vu des histoires de succès importantes. Par exemple, un prêteur a signalé une augmentation de 20 % des approbations de prêts sans défaut de paiement en utilisant notre système. Des histoires réelles de clients réels mettent en lumière notre efficacité.",
+        "ans11": "Notre plateforme est conçue pour évoluer avec vous. Que vous vous étendiez à de nouveaux marchés ou augmentiez votre portefeuille de prêts, notre IA s'adapte à vos besoins croissants. Nous incluons une option de conversion de devises pour permettre des prêts transfrontaliers sans frais supplémentaires.",
+        "ans12": "Commencer est simple ! Cliquez sur le bouton 'Commencer', remplissez le formulaire avec vos informations et l'un de nos experts vous contactera pour vous guider dans le processus de configuration.",
+        "ans13": "Notre solution se distingue par son accent sur le secteur de la santé et ses avantages directs, tels que la réduction des coûts des médicaments pour les utilisateurs. De plus, notre plateforme alimentée par l'IA rationalise l'ensemble du processus de prêt, de la vérification des clients à la dispersion et à la collecte des prêts.",
+        "ans14": "Nous croyons en la transparence. Tous les prix sont clairs, sans frais cachés. Notre modèle comprend un service complet pour un tarif forfaitaire.",
+        "ans15": "Pour des questions ou un support détaillé, n'hésitez pas à nous contacter via le formulaire, envoyer un email à info@10mg.co.uk ou nous appeler.",
+        "ans16": "Oui, la plateforme 10mg Health fonctionne comme une solution de commerce électronique. Notre plateforme permet aux utilisateurs de parcourir et d'acheter des produits de santé facilement.",
+        "ans17": "Notre plateforme utilise le cryptage SSL et respecte les normes pour des transactions en ligne sécurisées.",
+        "ans18": "Demander un crédit sur la plateforme 10mg Health est simple lors du processus de paiement. Notre IA vous guide à travers le processus.",
+        "ans19": "Rembourser sur la plateforme 10mg Health est simple et sans tracas. À travers votre tableau de bord, vous pouvez facilement gérer vos remboursements en utilisant divers moyens tels que les cartes de débit, les prélèvements automatiques et les virements bancaires. Pour vous aider à rester à jour, vous recevrez des rappels en temps opportun avant chaque échéance de paiement, garantissant ainsi une gestion financière efficace et l'évitement des frais de retard. Notre tableau de bord convivial vous permet de consulter votre calendrier de remboursement, de suivre votre historique de paiement et d'apporter les ajustements nécessaires, offrant une expérience de remboursement sans accroc qui vous permet de vous concentrer sur votre santé et votre bien-être sans stress financier. Un calendrier de remboursement ponctuel et à jour améliore positivement votre cote de crédit et permet à votre limite de prêt d'augmenter progressivement.",
+        "ans20": "Oui, nous avons une politique de retour. Consultez notre page pour plus de détails.",
+        "ans21": "Oui, nous offrons des ressources pour vous aider à gérer votre crédit, y compris des conseils sur la budgétisation et les paiements à temps."
+      },
+      "contact": "Vous ne trouvez pas ce que vous cherchez ?",
+      "description": "Si vous avez d'autres questions ou avez besoin d'aide, appelez-nous, envoyez un e-mail ou remplissez simplement le formulaire ci-dessous, et notre équipe dédiée vous répondra rapidement. Vos demandes sont importantes, et nous sommes impatients de vous fournir les informations dont vous avez besoin.",
+      "whatsappM": "Envoyez-nous un message",
+      "emailM": "Envoyez-nous un e-mail"
+    }
+  }
+}

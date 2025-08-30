@@ -1,0 +1,62 @@
+{
+  "faq": {
+    "hero": {
+      "title": "Empowering Healthcare Financing with AI Precision: Your Questions Answered",
+      "search": "search for a topic or question"
+    },
+    "content": {
+      "topic": "Browse common topics",
+      "questions": {
+        "ques1": "What is 10mg Health's AI Credit Scoring Solution?",
+        "ques2": "How Does Your Credit Scoring System Work?",
+        "ques3": "Why Should Lenders Trust Your AI for Credit Decisions?",
+        "ques4": "How Fast Can I Make Lending Decisions with Your System?",
+        "ques5": "Is This Solution Suitable for All Types of Healthcare Providers?",
+        "ques6": "Can You Explain the Impact on Patient Care Costs?",
+
+        "ques7": "Security and Privacy: How Do You Handle Sensitive Data?",
+        "ques8": "What Kind of Support Can I Expect After Implementing Your Solution?",
+        "ques9": "How Does Your Partnership with Medication Manufacturers Benefit Us?",
+        "ques10": "Can You Provide Examples of Successful Lending Outcomes?",
+        "ques11": "What if I Need to Scale Up My Lending Operations?",
+        "ques12": "How Do I Start Using Your Credit Scoring Solution?",
+        "ques13": "What Sets Your Solution Apart from Other Credit Scoring Platforms?",
+        "ques14": "Are There Any Hidden Costs or Charges?",
+        "ques15": "How Can I Learn More or Contact Support?",
+        "ques16": "Does 10mg Health Operate as an E-Commerce Solution?",
+        "ques17": "How Secure is the E-Commerce Platform for Transactions?",
+        "ques18": "How Can I Apply for Credit on the Platform?",
+        "ques19": "How Do I Make Repayments for Purchases Made on Credit?",
+        "ques20": "Can I Return Products Purchased Through the Platform?",
+        "ques21": "Are There Educational Resources to Help Me Understand How to Manage Credit Responsibly?"
+      },
+      "answers": {
+        "ans1": "Our tool uses advanced AI to check if healthcare providers can be trusted to pay back a loan. This helps lenders make safer decisions without needing a guarantee. It's about making lending less risky for lenders and giving more healthcare providers access to loans.",
+        "ans2": "Our system analyzes a range of key data points to assess the repayment capacity of healthcare providers. By leveraging AI, we provide a detailed risk profile, helping a lender decide whether to lend with greater accuracy and confidence.",
+        "ans3": "We've harnessed the power of machine learning algorithms and real-time data analytics to make our scoring not only precise, but also able to swiftly adapt to new information. This dynamic strategy reduces risk and boosts confidence in the lending process.",
+        "ans4": "Our digital verification system integrates seamlessly for swift analysis, allowing lenders to make decisions within minutes, compared with traditional methods that run into months. This means quicker access to funds for healthcare providers.",
+        "ans5": " Absolutely! Whether you're dealing with pharmacies, hospitals, or clinics, our solution scales to fit various healthcare settings in emerging markets, ensuring inclusivity.",
+        "ans6": "By facilitating easier financing, healthcare providers can afford medications at lower rates, which directly reduces out-of-pocket costs for patients by up to 15%. It's about making healthcare more affordable.",
+        "ans7": "We prioritize data security with state-of-the-art encryption and compliance with international data protection regulations. Your data, and that of the healthcare providers, remains confidential.",
+        "ans8": "We offer comprehensive support, including integration assistance, training, and ongoing customer service to ensure you get the most out of our platform. We're here to help you succeed.",
+        "ans9": "Our partnerships ensure a stable supply chain, allowing for bulk buying at lower costs. This benefit cascades down to you, offering competitive financing options that are both safe and beneficial.",
+        "ans10": "Here at 10mg Health, we've seen significant success stories. For instance, one lender reported a 20% increase in loan approvals with zero defaults using our system. Real stories from real customers highlight our effectiveness.",
+        "ans11": "Our platform is designed to scale with you. Whether you're expanding into new markets or increasing your loan portfolio, our AI adapts to meet your growing needs. We are including a multi-currency conversion option to enable seamless cross-border lending at no additional cost. This feature allows you to lend and receive repayments in multiple currencies effortlessly, facilitating international transactions and helping you reach a broader customer base without worrying about currency exchange complexities",
+        "ans12": "Getting started is easy! Click on the Get Started button, fill out the form with your details, and one of our experts will reach out to guide you through the setup process.",
+        "ans13": "Our solution stands out by focusing on the healthcare sector and providing direct benefits such as reduced medication costs for users. Unlike generic credit scoring platforms, we tailor our services to meet the unique needs of healthcare consumers, ensuring that financial solutions align with their well-being. Additionally, our AI-driven platform streamlines the entire lending process, from customer verification to loan disbursement and collection, through a simple dashboard. This comprehensive approach enhances operational efficiency and provides a user-friendly experience, allowing you to handle all aspects of lending without the need for complex integrations.",
+        "ans14": "We believe in transparency. All pricing is upfront, with no hidden fees. Our model includes comprehensive service for a flat fee, ensuring you know exactly what you're paying for.",
+        "ans15": "For detailed inquiries or support, feel free to reach out via our contact form, email us at info@10mg.co.uk, or call our support hotline. We're here to help you every step of the way.",
+        "ans16": "Yes, the 10mg Health Platform operates a comprehensive e-commerce solution tailored specifically for healthcare needs. Our platform allows users to easily browse and purchase a wide range of health products, including prescription medications, over-the-counter drugs, wellness supplements, and personal care items. With a user-friendly interface and secure payment options, we ensure a seamless and safe shopping experience. Additionally, our integrated AI Credit Scoring system enables eligible users to make purchases on credit with personalized limits, making essential health products more accessible. Whether you're managing your daily health needs or seeking specialized medications, our e-commerce solution is designed to provide convenience and reliability.",
+        "ans17": "Our platform employs SSL encryption and meets industry standards for online transactions to ensure that your shopping experience is secure and reliable.",
+        "ans18": "Easily apply for credit on the 10mg Health Platform at checkout. Our AI guides you through the process, reviews your credit score, and connects you with a lender instantly for a quick decision, tailored to your financial situation.",
+        "ans19": "Making repayments on the 10mg Health Platform is straightforward and hassle-free. Through your account dashboard, you can easily manage repayments using various methods such as debit cards, direct debit, and bank transfers. To help you stay on schedule, you'll receive timely reminders before each payment due date, ensuring effective financial management and the avoidance of late fees. Our user-friendly dashboard allows you to view your repayment schedule, track your payment history, and make necessary adjustments, providing a seamless repayment experience that lets you focus on your health and well-being without financial stress. A timely and up to date repayment schedule positively impacts on your credit score and allows your lending limit to increase invariably.",
+        "ans20": "Yes, we have a return policy in place. Please refer to our Return Policy page for details on eligibility, time frames, and the return process.",
+        "ans21": "Yes, we offer resources and guidelines on our platform to help you manage your credit wisely, including tips on budgeting and timely repayments.We're committed to making healthcare financing accessible and safe. If your question wasn't covered here, don't hesitate to send us an email. Let's make a difference in healthcare together!"
+      },
+      "contact": "Can’t find what you are looking for?",
+      "description": "If you've got more questions or need further assistance, give us a call, send an email or simply fill out the form below, and our dedicated team will get back to you promptly. Your inquiries matter, and we're eager to provide the information you need.",
+      "whatsappM": "Text us",
+      "emailM": "Email us"
+    }
+  }
+}

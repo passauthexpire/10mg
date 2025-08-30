@@ -1,0 +1,61 @@
+{
+  "faq": {
+    "hero": {
+      "title": "We dey boost healthcare money matter wit AI precision: Your questions don get answer",
+      "search": "find topic or question"
+    },
+    "content": {
+      "topic": "Check common topics",
+      "questions": {
+        "ques1": "Wetin be 10mg Health AI Credit Scoring Solution?",
+        "ques2": "How una credit scoring system dey work?",
+        "ques3": "Why lenders go fit trust una AI for credit decisions?",
+        "ques4": "How quick I go fit make credit decisions with una system?",
+        "ques5": "Dis solution go fit work for all type of health care providers?",
+        "ques6": "Fit explain the impact wey e get for patient care cost?",
+        "ques7": "Security and Privacy: how una dey handle sensitive data?",
+        "ques8": "Wetin I fit expect for support after I don implement una solution?",
+        "ques9": "How una partnership with drug manufacturers go benefit us?",
+        "ques10": "Fit give example of success stories for loan outcomes?",
+        "ques11": "Wetin I go do if I need scale my loan operations?",
+        "ques12": "How I fit start to use una credit scoring solution?",
+        "ques13": "Wetin make una solution different from other credit scoring platforms?",
+        "ques14": "Any hidden costs or charges dey?",
+        "ques15": "How I go fit get more information or contact support?",
+        "ques16": "10mg Health dey operate as eCommerce solution?",
+        "ques17": "How secure una eCommerce platform be for transactions?",
+        "ques18": "How I go take apply for credit for the platform?",
+        "ques19": "How I go fit make payment for credit purchases?",
+        "ques20": "Fit return items wey I buy through the platform?",
+        "ques21": "Any resources dey wey go fit help me learn how to manage credit well?"
+      },
+      "answers": {
+        "ans1": "Our tool dey use advanced AI check whether healthcare providers go fit pay back loan. Dis go help lenders take safer decisions wey no need collateral. Na to make lending no risky for lenders and give more providers chance to get loan.",
+        "ans2": "Our system go check different important points to measure whether healthcare providers go fit repay loan. Using AI, we dey give lenders detailed risk profile wey go help dem take accurate and confident decision.",
+        "ans3": "We don use machine learning and real-time data analysis make our scoring accurate and quick adapt to new information. Dis dynamic strategy dey reduce risk and build confidence for the lending process.",
+        "ans4": "Our digital verification system dey integrate smoothly for fast analysis, lenders go fit take decision within minutes, unlike traditional methods wey fit take months. Dis mean quick access to funds for healthcare providers.",
+        "ans5": "Yes, whether na pharmacy, hospital or clinics, our solution fit work for different healthcare environments wey dey for emerging markets, wey go ensure inclusion.",
+        "ans6": "With easier financing, providers fit buy drugs for cheaper price, dis go make patient care cost reduce by 15%. Na to make healthcare cheaper for everybody.",
+        "ans7": "We dey prioritize data security with advanced encryption and we dey follow global data protection laws. Your data and providers' own go dey safe.",
+        "ans8": "We dey offer complete support, wey include integration assistance, training, and customer service go continue to help make sure you get the best out of our platform. We dey here to help you succeed.",
+        "ans9": "Our partnership go make sure say we get steady supply chain, wey go allow bulk purchase for lower cost. Dis benefit go reach you, offer competitive financing wey secure and beneficial.",
+        "ans10": "For 10mg Health, we don see better success stories. For example, one lender see 20% loan approval increase without default with our system. Real life stories from real customers dey show our effectiveness.",
+        "ans11": "Our platform dey designed to scale with you. Whether you dey expand enter new market or increase your loan portfolio, our AI go adapt to your growing needs. We add currency conversion option wey allow cross-border loans without extra cost.",
+        "ans12": "To start na simple thing! Just click 'Get Started' button, fill the form with your details and one of our experts go contact you to guide you through the setup.",
+        "ans13": "Our solution stand out because e dey focus on healthcare sector and e dey provide direct benefit like reduction in drug cost for users. Our AI-powered platform dey streamline the entire loan process, from customer verification to loan disbursement and collection.",
+        "ans14": "We believe for transparency. All pricing dey clear with no hidden fees. Our model na all-inclusive service for flat fee.",
+        "ans15": "For any query or detailed support, no hesitate to contact us through the form, email us for info@10mg.co.uk or call us.",
+        "ans16": "Yes, 10mg Health platform dey operate as eCommerce solution. Our platform dey allow users browse and buy health products easily.",
+        "ans17": "Our platform dey use SSL encryption and dey follow the standards to ensure secure online transactions.",
+        "ans18": "To apply for credit on 10mg Health platform na easy process for checkout. Our AI go guide you through the process.",
+        "ans19": "To pay back for wetin you borrow for 10mg Health Platform na very simple and no go give you wahala. Through your account dashboard, you fit easily manage your payments using different methods like debit card, direct debit, and bank transfer. To make sure you no miss payment, we go send you reminders before the time reach, so you fit manage your money well and no go get extra fees. Our dashboard go show you your payment schedule, your payment history, and you fit make changes when you need am. This go make the whole payment process smooth, so you fit focus on your health without worrying about money. When you dey pay back on time, e go help your credit score and fit make your borrowing limit increase.",
+        "ans20": "Yes, we get return policy. Check our page for full details.",
+        "ans21": "Yes, we get resources wey go help you manage your credit well, including budgeting and timely payment advice."
+      },      
+      "contact": "You no fit find wetin you dey look for?",
+      "description": "If you get more questions or you need help, call us, send email or fill the form wey dey below, our team go reply you quick quick. Your question dey important and we dey ready to give you the info wey you need.",
+      "whatsappM": "Text us",
+      "emailM": "Send us email"
+    }
+  }
+}
